@@ -1,6 +1,6 @@
 {
     "contentVersion":  2,
-    "notes":  "Beta 0.1.66: тестирование полноэкранного открытия приложений из меню и возврата на трёхпанельный рабочий стол.",
+    "notes":  "Beta 0.1.66: fullscreen app launch from app menu and return to three-panel desktop test.",
     "requirePro":  false,
     "apkVersionCode":  67,
     "apkVersionName":  "0.1.66",
