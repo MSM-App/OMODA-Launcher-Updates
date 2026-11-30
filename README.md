@@ -29,6 +29,8 @@ OMODA Launcher — альтернативный главный экран авт
 
 **[Скачать OMODA Launcher 0.1.66](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/tag/app-v0.1.66-debug)**
 
+Для настройки разрешений после установки доступен отдельный **[ADB-пакет для Windows](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.66-debug/OMODA_Launcher_ADB_Permissions_0.1.66.zip)**. Внутри — GrantPermissions.bat и необходимые инструменты ADB. Подключите магнитолу к компьютеру, подтвердите USB-отладку и запустите BAT-файл.
+
 Все опубликованные сборки находятся в разделе [Releases](https://github.com/MSM-App/OMODA-Launcher-Updates/releases).
 
 ## О проекте
