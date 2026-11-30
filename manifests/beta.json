@@ -1,5 +1,13 @@
 {
-  "contentVersion": 1,
-  "notes": "Начальная версия Beta-канала. Обновлений контента пока нет.",
-  "files": []
+  "contentVersion": 2,
+  "notes": "Тестовое Beta-обновление ресурсов (проверка OTA и SHA-256).",
+  "requirePro": false,
+  "files": [
+    {
+      "path": "space/dancer_rig/hair_bun.png",
+      "url": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
+      "sha256": "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
+      "size": 12548
+    }
+  ]
 }
