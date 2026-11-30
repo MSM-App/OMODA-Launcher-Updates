@@ -1,17 +1,17 @@
 {
-    "contentVersion":  2,
-    "notes":  "Beta 0.1.66: fullscreen app launch from app menu and return to three-panel desktop test.",
-    "requirePro":  false,
-    "apkVersionCode":  67,
-    "apkVersionName":  "0.1.66",
-    "apkUrl":  "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.66-debug/OMODA_Launcher_0.1.66-debug.apk",
-    "apkSha256":  "8eb8793a200d130d4bca96b2c0795f847af350fcccbc74d9ec500bd54403661d",
-    "files":  [
-                  {
-                      "path":  "space/dancer_rig/hair_bun.png",
-                      "url":  "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
-                      "sha256":  "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
-                      "size":  12548
-                  }
-              ]
+  "contentVersion": 2,
+  "notes": "Beta 0.1.66: экран «Поддержать автора» (QR Ozon Банка), исправлен возврат по HOME, меню приложений в полный экран, DEX + контент OTA.",
+  "requirePro": false,
+  "apkVersionCode": 67,
+  "apkVersionName": "0.1.66",
+  "apkUrl": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.66-debug/OMODA_Launcher_0.1.66-debug.apk",
+  "apkSha256": "bc7d3dce57edfb281b2f43f6e8dad33acc453f8ece31a1d5ad63b70b81e6a42f",
+  "files": [
+    {
+      "path": "space/dancer_rig/hair_bun.png",
+      "url": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
+      "sha256": "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
+      "size": 12548
+    }
+  ]
 }
