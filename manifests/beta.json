@@ -1,7 +1,11 @@
 {
   "contentVersion": 2,
-  "notes": "Тестовое Beta-обновление ресурсов (проверка OTA и SHA-256).",
+  "notes": "Beta 0.1.63: полноэкранный навигатор (windowingMode=1) и Ghost Air Play/Pause без рамки.",
   "requirePro": false,
+  "apkVersionCode": 64,
+  "apkVersionName": "0.1.63",
+  "apkUrl": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.63-debug/OMODA_Launcher_0.1.63-debug.apk",
+  "apkSha256": "a677c366eb5aafa98f45bad96e28b9a14933e80cff22928c4a5dce959ee059ba",
   "files": [
     {
       "path": "space/dancer_rig/hair_bun.png",
