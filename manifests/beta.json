@@ -1,11 +1,11 @@
 {
   "contentVersion": 2,
-  "notes": "Beta 0.1.64: исправлен PackageInstaller (закрытие потока перед commit).",
+  "notes": "Beta 0.1.65: разделение обновления приложения и контента, проверка разрешения PackageInstaller, экранная HEX-клавиатура PRO.",
   "requirePro": false,
-  "apkVersionCode": 65,
-  "apkVersionName": "0.1.64",
-  "apkUrl": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.64-debug/OMODA_Launcher_0.1.64-debug.apk",
-  "apkSha256": "8952eb7b3570475d349cf93047baa21052131b2e628292abc544fe2ef683750f",
+  "apkVersionCode": 66,
+  "apkVersionName": "0.1.65",
+  "apkUrl": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.65-debug/OMODA_Launcher_0.1.65-debug.apk",
+  "apkSha256": "31c82096ad89da27147bd8fa14f3ff99cf26cb990c258548219624a111d8bc1a",
   "files": [
     {
       "path": "space/dancer_rig/hair_bun.png",
