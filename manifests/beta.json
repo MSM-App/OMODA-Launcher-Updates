@@ -1,11 +1,11 @@
 {
   "contentVersion": 7,
-  "notes": "VehicleDiagnostics withdrawn. Experimental code OTA updates are paused.",
+  "notes": "OMODA Launcher 0.1.68 beta: API v2, Wi-Fi/SIM indicators, HOME manager, TAB/ENTER/BACK helper.",
   "requirePro": false,
-  "apkVersionCode": 68,
-  "apkVersionName": "0.1.67",
-  "apkUrl": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/OMODA_Launcher_0.1.67-debug.apk",
-  "apkSha256": "1fa702eda9c7846b1d5398cef2732dc43ce4fc6d21680af129538aaf19329ad6",
+  "apkVersionCode": 69,
+  "apkVersionName": "0.1.68",
+  "apkUrl": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.68/OMODA_Launcher_0.1.68-debug.apk",
+  "apkSha256": "2bdd2bad6ef0d89c81fb625f045324c48786e1abec5e1cb09472da2974aed529",
   "files": [
     {
       "path": "space/dancer_rig/hair_bun.png",
