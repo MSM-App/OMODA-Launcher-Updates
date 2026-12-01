@@ -1,6 +1,6 @@
 {
-    "contentVersion":  6,
-    "notes":  "VehicleDiagnostics v1.3: Choose home application",
+    "contentVersion":  7,
+    "notes":  "VehicleDiagnostics v1.4: request HOME role with user consent",
     "requirePro":  false,
     "apkVersionCode":  68,
     "apkVersionName":  "0.1.67",
@@ -15,9 +15,9 @@
                   },
                   {
                       "path":  "code/vehicle_diagnostics.jar",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/content-v6/VehicleDiagnostics.jar",
-                      "sha256":  "356233711cfd64dda4dada49b1c98aef7bee71136fe53310a7b2eeb8fdabe0bc",
-                      "size":  10280
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/content-v7/VehicleDiagnostics.jar",
+                      "sha256":  "eb32ef2a6f20ab5977959ebad233d3de4f844142112f50b839657cc909806e44",
+                      "size":  10778
                   }
               ]
 }
