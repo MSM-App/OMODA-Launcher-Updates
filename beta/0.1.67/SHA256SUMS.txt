@@ -1,0 +1,2 @@
+8c10d54c17e25e4cba3b68f629b06f664a552e105c53a0aab91cc4f662fbef22  OMODA_Launcher_0.1.67-debug.apk
+6ea24ea1ffe0183555070434c7faa1d1a10e4450ab4843d4fc73c94d9fe15a31  VehicleDiagnostics.jar
