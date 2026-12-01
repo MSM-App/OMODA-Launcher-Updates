@@ -1,23 +1,17 @@
 {
-    "contentVersion":  7,
-    "notes":  "VehicleDiagnostics v1.4: request HOME role with user consent",
-    "requirePro":  false,
-    "apkVersionCode":  68,
-    "apkVersionName":  "0.1.67",
-    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/OMODA_Launcher_0.1.67-debug.apk",
-    "apkSha256":  "1fa702eda9c7846b1d5398cef2732dc43ce4fc6d21680af129538aaf19329ad6",
-    "files":  [
-                  {
-                      "path":  "space/dancer_rig/hair_bun.png",
-                      "url":  "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
-                      "sha256":  "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
-                      "size":  12548
-                  },
-                  {
-                      "path":  "code/vehicle_diagnostics.jar",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/content-v7/VehicleDiagnostics.jar",
-                      "sha256":  "eb32ef2a6f20ab5977959ebad233d3de4f844142112f50b839657cc909806e44",
-                      "size":  10778
-                  }
-              ]
+  "contentVersion": 7,
+  "notes": "VehicleDiagnostics withdrawn. Experimental code OTA updates are paused.",
+  "requirePro": false,
+  "apkVersionCode": 68,
+  "apkVersionName": "0.1.67",
+  "apkUrl": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/OMODA_Launcher_0.1.67-debug.apk",
+  "apkSha256": "1fa702eda9c7846b1d5398cef2732dc43ce4fc6d21680af129538aaf19329ad6",
+  "files": [
+    {
+      "path": "space/dancer_rig/hair_bun.png",
+      "url": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
+      "sha256": "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
+      "size": 12548
+    }
+  ]
 }

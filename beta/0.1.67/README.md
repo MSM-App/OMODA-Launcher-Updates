@@ -1,24 +1,9 @@
-# OMODA Launcher 0.1.67 — beta files
+# OMODA Launcher 0.1.67 — beta
 
-Предварительные сборки для ручного скачивания и тестирования. Это **не GitHub Release** и не стабильный релиз.
+В каталоге оставлен базовый APK версии 0.1.67 (versionCode 68).
 
-## Файлы
+- Скачать OMODA_Launcher_0.1.67-debug.apk:
+  https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/OMODA_Launcher_0.1.67-debug.apk
+- Контрольная сумма APK находится в SHA256SUMS.txt.
 
-- [OMODA_Launcher_0.1.67-debug.apk](https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/OMODA_Launcher_0.1.67-debug.apk) — приложение, versionCode 68 / versionName 0.1.67.
-- [VehicleDiagnostics.jar](https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/VehicleDiagnostics.jar) — отдельный OTA-модуль диагностики автомобиля (read-only).
-- [SHA256SUMS.txt](https://github.com/MSM-App/OMODA-Launcher-Updates/blob/main/beta/0.1.67/SHA256SUMS.txt) — контрольные суммы файлов.
-
-## Установка и обновление компонентов
-
-1. Скачайте APK и установите его поверх предыдущей версии лаунчера.
-2. APK 0.1.67 по умолчанию использует Beta-канал обновлений, если пользователь ранее не выбрал собственный URL.
-3. OTA: select Beta, check updates and download content v3. No APK reinstall is needed for module updates.
-4. Чтобы получить следующие версии модулей, повторите проверку обновлений. Переустанавливать APK для обновления JAR не требуется.
-
-Обновление компонентов запускается пользователем через экран обновлений; автоматическая фоновая проверка при каждом старте не заявляется.
-
-## Проверка
-
-Загрузка модуля и открытие экрана диагностики проверены на Android-эмуляторе emulator-5554. Проверка на реальном автомобиле ещё не заявляется.
-
-Это предварительная beta-сборка, а не стабильный релиз. GitHub Releases и стабильный OTA-манифест manifests/stable.json не изменялись.
+Важно: экспериментальный VehicleDiagnostics.jar снят с публикации. OTA-модули диагностики v4–v7 удалены из репозитория. Распространение экспериментального кода через Beta OTA временно приостановлено.
