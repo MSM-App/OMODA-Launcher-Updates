@@ -1,6 +1,6 @@
 {
-    "contentVersion":  3,
-    "notes":  "Beta 0.1.67: read-only VehicleDiagnostics OTA",
+    "contentVersion":  4,
+    "notes":  "VehicleDiagnostics v1.1: Android default home app selector",
     "requirePro":  false,
     "apkVersionCode":  68,
     "apkVersionName":  "0.1.67",
@@ -15,9 +15,9 @@
                   },
                   {
                       "path":  "code/vehicle_diagnostics.jar",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/VehicleDiagnostics.jar",
-                      "sha256":  "6ea24ea1ffe0183555070434c7faa1d1a10e4450ab4843d4fc73c94d9fe15a31",
-                      "size":  9329
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/content-v4/VehicleDiagnostics.jar",
+                      "sha256":  "af816dfd330d4209e6c9611f8c72e90e5dfbfad739cbcebd2879ac51cf70b10a",
+                      "size":  9644
                   }
               ]
 }
