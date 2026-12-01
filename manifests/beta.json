@@ -1,6 +1,6 @@
 {
-    "contentVersion":  5,
-    "notes":  "VehicleDiagnostics v1.2: reset own preferred HOME selection",
+    "contentVersion":  6,
+    "notes":  "VehicleDiagnostics v1.3: Choose home application",
     "requirePro":  false,
     "apkVersionCode":  68,
     "apkVersionName":  "0.1.67",
@@ -15,9 +15,9 @@
                   },
                   {
                       "path":  "code/vehicle_diagnostics.jar",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/content-v5/VehicleDiagnostics.jar",
-                      "sha256":  "620695db336a82ad8948d665a9df27468eae8214296e4b5d70e665468aee165d",
-                      "size":  10284
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/content-v6/VehicleDiagnostics.jar",
+                      "sha256":  "356233711cfd64dda4dada49b1c98aef7bee71136fe53310a7b2eeb8fdabe0bc",
+                      "size":  10280
                   }
               ]
 }
