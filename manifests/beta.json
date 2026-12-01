@@ -1,23 +1,23 @@
 {
-  "contentVersion": 3,
-  "notes": "Beta 0.1.67: первичная установка VehicleDiagnostics.jar и OTA-обновления модулей без переустановки APK.",
-  "requirePro": false,
-  "apkVersionCode": 68,
-  "apkVersionName": "0.1.67",
-  "apkUrl": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/OMODA_Launcher_0.1.67-debug.apk",
-  "apkSha256": "1fa702eda9c7846b1d5398cef2732dc43ce4fc6d21680af129538aaf19329ad6",
-  "files": [
-    {
-      "path": "space/dancer_rig/hair_bun.png",
-      "url": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
-      "sha256": "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
-      "size": 12548
-    },
-    {
-      "path": "code/vehicle_diagnostics.jar",
-      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/VehicleDiagnostics.jar",
-      "sha256": "6ea24ea1ffe0183555070434c7faa1d1a10e4450ab4843d4fc73c94d9fe15a31",
-      "size": 9329
-    }
-  ]
+    "contentVersion":  3,
+    "notes":  "Beta 0.1.67: read-only VehicleDiagnostics OTA",
+    "requirePro":  false,
+    "apkVersionCode":  68,
+    "apkVersionName":  "0.1.67",
+    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/OMODA_Launcher_0.1.67-debug.apk",
+    "apkSha256":  "1fa702eda9c7846b1d5398cef2732dc43ce4fc6d21680af129538aaf19329ad6",
+    "files":  [
+                  {
+                      "path":  "space/dancer_rig/hair_bun.png",
+                      "url":  "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
+                      "sha256":  "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
+                      "size":  12548
+                  },
+                  {
+                      "path":  "code/vehicle_diagnostics.jar",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.67/VehicleDiagnostics.jar",
+                      "sha256":  "6ea24ea1ffe0183555070434c7faa1d1a10e4450ab4843d4fc73c94d9fe15a31",
+                      "size":  9329
+                  }
+              ]
 }
