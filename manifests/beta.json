@@ -1,10 +1,10 @@
 {
-    "apkSha256":  "2569d0130b840bccc89bb010498448777e91e8026d54be527e84c2e2dd8ad5b6",
+    "apkSha256":  "47fb5b9baa6713ebe16385370c9c3a092452a2198cc383e02b9de5c2ad9267cc",
     "requirePro":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/OMODA_Launcher_0.1.69-debug.apk",
+    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.70/OMODA_Launcher_0.1.70-debug.apk",
     "contentVersion":  10,
-    "notes":  "OTA v10: видео-девушки (540x960) + модуль источников музыки (VK Музыка, + Другое приложение, удаление ✕).",
-    "apkVersionName":  "0.1.69",
+    "notes":  "OMODA Launcher 0.1.70 beta: Maps Left/Player Right toggle, VK Music \u0026 custom sources, API v3 + video dancers v10.",
+    "apkVersionName":  "0.1.70",
     "files":  [
                   {
                       "path":  "space/dancer_rig/hair_bun.png",
@@ -55,18 +55,18 @@
                       "size":  1264652
                   }
               ],
-    "apkVersionCode":  70,
+    "apkVersionCode":  71,
     "modules":  [
                     {
                         "jarPath":  "code/music_sources.jar",
                         "id":  "music_sources",
-                        "subtitle":  "VK Музыка и сохранённые приложения в плеере",
+                        "subtitle":  "VK РњСѓР·С‹РєР° Рё СЃРѕС…СЂР°РЅС‘РЅРЅС‹Рµ РїСЂРёР»РѕР¶РµРЅРёСЏ РІ РїР»РµРµСЂРµ",
                         "version":  "1.0",
                         "autoLoad":  true,
-                        "icon":  "♫",
+                        "icon":  "в™«",
                         "settingsCategory":  "",
                         "className":  "com.omoda.launcher.modules.MusicSourcesModule",
-                        "title":  "Источники музыки",
+                        "title":  "РСЃС‚РѕС‡РЅРёРєРё РјСѓР·С‹РєРё",
                         "parentCategory":  "",
                         "minApiVersion":  3
                     }
