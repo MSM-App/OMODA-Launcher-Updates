@@ -1,10 +1,10 @@
 {
-    "apkSha256":  "c2fdc113a3b656e1584ee3943905789782f3e8b4b6aec989d6e453318a05a1d4",
+    "apkSha256":  "1ad06111d525ab918d0f282ba2f43db71aeb65827103dc80f3651a4cac4ae011",
     "requirePro":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.72/OMODA_Launcher_0.1.72-debug.apk",
+    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/OMODA_Launcher_0.1.73-debug.apk",
     "contentVersion":  10,
-    "notes":  "OMODA Launcher 0.1.72 Beta: 12-полосный эквалайзер с детальными высокими, 3-полосный MBC + Clarity, новый Центр обновлений, тематические диалоги, API v3.",
-    "apkVersionName":  "0.1.72",
+    "notes":  "OMODA Launcher 0.1.73 Beta: строгая привязка всех диалогов внутрь центральной панели, контраст кнопок, проверка недостающих OTA-файлов, 12-полосный эквалайзер + MBC + Clarity.",
+    "apkVersionName":  "0.1.73",
     "files":  [
                   {
                       "path":  "space/dancer_rig/hair_bun.png",
@@ -55,7 +55,7 @@
                       "size":  1264652
                   }
               ],
-    "apkVersionCode":  73,
+    "apkVersionCode":  74,
     "modules":  [
                     {
                         "jarPath":  "code/music_sources.jar",
