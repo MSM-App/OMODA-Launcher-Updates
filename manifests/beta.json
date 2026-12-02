@@ -1,5 +1,5 @@
 {
-    "apkSha256": "efddc74c54e2b8d7154b223f1dcdd08f21c55d548f5587058b4fc48ea6b78c3d",
+    "apkSha256": "aeecf5f043ba22157d0df240908298fd631de566a21fc256be42d9154d982769",
     "requirePro":  false,
     "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.70/OMODA_Launcher_0.1.70-debug.apk",
     "contentVersion":  10,
@@ -60,13 +60,13 @@
                     {
                         "jarPath":  "code/music_sources.jar",
                         "id":  "music_sources",
-                        "subtitle":  "VK Р СљРЎС“Р В·РЎвЂ№Р С”Р В° Р С‘ РЎРѓР С•РЎвЂ¦РЎР‚Р В°Р Р…РЎвЂР Р…Р Р…РЎвЂ№Р Вµ Р С—РЎР‚Р С‘Р В»Р С•Р В¶Р ВµР Р…Р С‘РЎРЏ Р Р† Р С—Р В»Р ВµР ВµРЎР‚Р Вµ",
+                        "subtitle":  "VK Р В РЎС™Р РЋРЎвЂњР В Р’В·Р РЋРІР‚в„–Р В РЎвЂќР В Р’В° Р В РЎвЂ Р РЋР С“Р В РЎвЂўР РЋРІР‚В¦Р РЋР вЂљР В Р’В°Р В Р вЂ¦Р РЋРІР‚ВР В Р вЂ¦Р В Р вЂ¦Р РЋРІР‚в„–Р В Р’Вµ Р В РЎвЂ”Р РЋР вЂљР В РЎвЂР В Р’В»Р В РЎвЂўР В Р’В¶Р В Р’ВµР В Р вЂ¦Р В РЎвЂР РЋР РЏ Р В Р вЂ  Р В РЎвЂ”Р В Р’В»Р В Р’ВµР В Р’ВµР РЋР вЂљР В Р’Вµ",
                         "version":  "1.0",
                         "autoLoad":  true,
-                        "icon":  "РІв„ўВ«",
+                        "icon":  "Р Р†РІвЂћСћР’В«",
                         "settingsCategory":  "",
                         "className":  "com.omoda.launcher.modules.MusicSourcesModule",
-                        "title":  "Р ВРЎРѓРЎвЂљР С•РЎвЂЎР Р…Р С‘Р С”Р С‘ Р СРЎС“Р В·РЎвЂ№Р С”Р С‘",
+                        "title":  "Р В Р’ВР РЋР С“Р РЋРІР‚С™Р В РЎвЂўР РЋРІР‚РЋР В Р вЂ¦Р В РЎвЂР В РЎвЂќР В РЎвЂ Р В РЎВР РЋРЎвЂњР В Р’В·Р РЋРІР‚в„–Р В РЎвЂќР В РЎвЂ",
                         "parentCategory":  "",
                         "minApiVersion":  3
                     }
