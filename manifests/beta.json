@@ -1,14 +1,22 @@
 {
-    "contentVersion":  9,
-    "requirePro":  false,
-    "apkVersionName":  "0.1.69",
     "apkSha256":  "2569d0130b840bccc89bb010498448777e91e8026d54be527e84c2e2dd8ad5b6",
+    "requirePro":  false,
+    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/OMODA_Launcher_0.1.69-debug.apk",
+    "contentVersion":  10,
+    "notes":  "OTA v10: видео-девушки (540x960) + модуль источников музыки (VK Музыка, + Другое приложение, удаление ✕).",
+    "apkVersionName":  "0.1.69",
     "files":  [
                   {
                       "path":  "space/dancer_rig/hair_bun.png",
                       "url":  "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
                       "sha256":  "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
                       "size":  12548
+                  },
+                  {
+                      "path":  "code/music_sources.jar",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/code/music_sources.jar",
+                      "sha256":  "3044a56a156877bf45713299b31a4de1f14b01c085d0a712f03d6901567c3584",
+                      "size":  9750
                   },
                   {
                       "path":  "videos/girl_1_dance.mp4",
@@ -48,6 +56,19 @@
                   }
               ],
     "apkVersionCode":  70,
-    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/OMODA_Launcher_0.1.69-debug.apk",
-    "notes":  "OMODA Launcher 0.1.69 beta: API v3 full OTA layout \u0026 panel placement, clean system menu, video dancers with disco LED sidebars."
+    "modules":  [
+                    {
+                        "jarPath":  "code/music_sources.jar",
+                        "id":  "music_sources",
+                        "subtitle":  "VK Музыка и сохранённые приложения в плеере",
+                        "version":  "1.0",
+                        "autoLoad":  true,
+                        "icon":  "♫",
+                        "settingsCategory":  "",
+                        "className":  "com.omoda.launcher.modules.MusicSourcesModule",
+                        "title":  "Источники музыки",
+                        "parentCategory":  "",
+                        "minApiVersion":  3
+                    }
+                ]
 }
