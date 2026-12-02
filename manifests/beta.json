@@ -1,8 +1,8 @@
 {
-    "contentVersion":  8,
+    "contentVersion":  9,
     "requirePro":  false,
-    "apkVersionName":  "0.1.68",
-    "apkSha256":  "b0377f5301f03475390b3c899fd7639604abbb8cad7683054e0ab134e844eea0",
+    "apkVersionName":  "0.1.69",
+    "apkSha256":  "2569d0130b840bccc89bb010498448777e91e8026d54be527e84c2e2dd8ad5b6",
     "files":  [
                   {
                       "path":  "space/dancer_rig/hair_bun.png",
@@ -12,42 +12,42 @@
                   },
                   {
                       "path":  "videos/girl_1_dance.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.68/videos/girl_1_dance.mp4",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_1_dance.mp4",
                       "sha256":  "701c020241a43c40182f43bd17cba0a34f79489e35afdbd235c0a2f3b37d4d4f",
                       "size":  1945025
                   },
                   {
                       "path":  "videos/girl_1_idle.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.68/videos/girl_1_idle.mp4",
-                      "sha256":  "a52093a0ac40ad969cd4f202ca199c0796e0fd4c9020613c0d545daa257f8cec",
-                      "size":  1511377
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_1_idle.mp4",
+                      "sha256":  "c4bec2df81100575f0a31837b92c4eaa9171f3e9db56d7c6e6ee6e6a48cb6d7a",
+                      "size":  1327150
                   },
                   {
                       "path":  "videos/girl_2_dance.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.68/videos/girl_2_dance.mp4",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_2_dance.mp4",
                       "sha256":  "c6dd2277b533f1aa9895ee4978e1f400b7ecab01b5f2f8e3cc23af072d531de6",
                       "size":  1663619
                   },
                   {
                       "path":  "videos/girl_2_idle.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.68/videos/girl_2_idle.mp4",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_2_idle.mp4",
                       "sha256":  "899e5db69cc6e4dd6723587f775b958c33df8c9d724912da39f5adb70ea69324",
                       "size":  1223655
                   },
                   {
                       "path":  "videos/girl_3_dance.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.68/videos/girl_3_dance.mp4",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_3_dance.mp4",
                       "sha256":  "a0e2d856fb55fb78f25402f1de3d025148ce47061b0fd3f235b202298db83e18",
                       "size":  2003432
                   },
                   {
                       "path":  "videos/girl_3_idle.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.68/videos/girl_3_idle.mp4",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_3_idle.mp4",
                       "sha256":  "589b3da1d5991220d2c9b77c70bfffb163f2c75c2bdf3bdd85848556d6699250",
                       "size":  1264652
                   }
               ],
-    "apkVersionCode":  69,
-    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.68/OMODA_Launcher_0.1.68-debug.apk",
-    "notes":  "OMODA Launcher 0.1.68 beta + 3 video dancer pairs (540x960 24fps) with disco LED sidebars."
+    "apkVersionCode":  70,
+    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/OMODA_Launcher_0.1.69-debug.apk",
+    "notes":  "OMODA Launcher 0.1.69 beta: API v3 full OTA layout \u0026 panel placement, clean system menu, video dancers with disco LED sidebars."
 }
