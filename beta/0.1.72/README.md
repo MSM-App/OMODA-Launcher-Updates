@@ -6,5 +6,5 @@
 - Все улучшения из `0.1.71`: новый **Центр обновлений**, тематические стеклянные диалоги (`WorkspaceDialogBuilder`), автоисправление UTF-8, `API v3`, компоновка «Карты слева / справа», VK Музыка, видео-девушки.
 
 - Скачать OMODA_Launcher_0.1.72-debug.apk:
-  https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.72/OMODA_Launcher_0.1.72-debug.apk
+  https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.72-debug/OMODA_Launcher_0.1.72-debug.apk
 - Контрольная сумма APK находится в SHA256SUMS.txt.
