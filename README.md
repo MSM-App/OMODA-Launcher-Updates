@@ -39,9 +39,12 @@ OMODA Launcher объединяет музыку, навигацию и быст
 
 ### 1. OMODA Launcher — APK
 
-**[Скачать актуальный APK лаунчера](https://github.com/MSM-App/OMODA-Launcher-Updates/releases)**
+**Актуальная тестовая сборка: OMODA Launcher 0.1.71 (API v3 · Beta).**
 
-Откройте раздел Releases и скачайте APK из последнего опубликованного релиза. APK обновляется отдельно от ADB-пакета.
+- **[Скачать OMODA Launcher 0.1.71 напрямую (APK)](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.71-debug/OMODA_Launcher_0.1.71-debug.apk)**
+- [Открыть страницу релиза 0.1.71 и контрольную сумму](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/tag/app-v0.1.71-debug)
+
+Это последняя опубликованная Beta-сборка. Предыдущие версии, включая 0.1.70, оставлены в Releases для истории и возможного отката. APK обновляется отдельно от ADB-пакета.
 
 ### 2. ADB-пакет для Windows — выдача разрешений
 
