@@ -2,8 +2,8 @@
     "apkSha256":  "1ad06111d525ab918d0f282ba2f43db71aeb65827103dc80f3651a4cac4ae011",
     "requirePro":  false,
     "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/OMODA_Launcher_0.1.73-debug.apk",
-    "contentVersion":  14,
-    "notes":  "OTA v14: добавлены 2 новых видео-фона OMODA C7 для «Живой панели» (C7 Studio 1 и C7 Studio 2).",
+    "contentVersion":  15,
+    "notes":  "OTA v15: новые модули отображаются сверху списка; включает 2 новых видео-фона OMODA C7 (C7 Studio 1 и C7 Studio 2).",
     "apkVersionName":  "0.1.73",
     "files":  [
                   {
@@ -88,17 +88,18 @@
     "apkVersionCode":  74,
     "modules":  [
                     {
-                        "jarPath":  "code/music_sources.jar",
-                        "id":  "music_sources",
-                        "subtitle":  "VK Музыка и сохранённые приложения в плеере",
+                        "id":  "app_window_tg",
+                        "title":  "Окно приложений и Telegram",
+                        "subtitle":  "Универсальное боковое окно приложений и QR-код @OMODA_C7_SOFT в «О программе».",
+                        "icon":  "⧉",
                         "version":  "1.0",
-                        "autoLoad":  true,
-                        "icon":  "♫",
+                        "minApiVersion":  3,
+                        "jarPath":  "code/app_window_tg.jar",
+                        "className":  "com.omoda.launcher.modules.AppWindowTelegramModule",
                         "settingsCategory":  "",
-                        "className":  "com.omoda.launcher.modules.MusicSourcesModule",
-                        "title":  "Источники музыки",
                         "parentCategory":  "",
-                        "minApiVersion":  3
+                        "autoLoad":  true,
+                        "disableNote":  "При отключении вернётся стандартная карточка навигации."
                     },
                     {
                         "id":  "nav_audio_resume",
@@ -115,18 +116,17 @@
                         "disableNote":  "При отключении музыка не будет автоматически возобновляться после голосовых подсказок навигатора."
                     },
                     {
-                        "id":  "app_window_tg",
-                        "title":  "Окно приложений и Telegram",
-                        "subtitle":  "Универсальное боковое окно приложений и QR-код @OMODA_C7_SOFT в «О программе».",
-                        "icon":  "⧉",
+                        "jarPath":  "code/music_sources.jar",
+                        "id":  "music_sources",
+                        "subtitle":  "VK Музыка и сохранённые приложения в плеере",
                         "version":  "1.0",
-                        "minApiVersion":  3,
-                        "jarPath":  "code/app_window_tg.jar",
-                        "className":  "com.omoda.launcher.modules.AppWindowTelegramModule",
-                        "settingsCategory":  "",
-                        "parentCategory":  "",
                         "autoLoad":  true,
-                        "disableNote":  "При отключении вернётся стандартная карточка навигации."
+                        "icon":  "♫",
+                        "settingsCategory":  "",
+                        "className":  "com.omoda.launcher.modules.MusicSourcesModule",
+                        "title":  "Источники музыки",
+                        "parentCategory":  "",
+                        "minApiVersion":  3
                     }
                 ]
 }
