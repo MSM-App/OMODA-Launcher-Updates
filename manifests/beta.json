@@ -2,8 +2,8 @@
     "apkSha256":  "1ad06111d525ab918d0f282ba2f43db71aeb65827103dc80f3651a4cac4ae011",
     "requirePro":  false,
     "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/OMODA_Launcher_0.1.73-debug.apk",
-    "contentVersion":  13,
-    "notes":  "OTA v13: универсальное свободное окно приложений и ссылка/QR-код Telegram (@OMODA_C7_SOFT) в разделе «О программе».",
+    "contentVersion":  14,
+    "notes":  "OTA v14: добавлены 2 новых видео-фона OMODA C7 для «Живой панели» (C7 Studio 1 и C7 Studio 2).",
     "apkVersionName":  "0.1.73",
     "files":  [
                   {
@@ -71,6 +71,18 @@
                       "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/assets/telegram_qr.png",
                       "sha256":  "dab5c3641febd93b920d57ba6f028e8fb8a80245d6e87d17c5207202286d29f0",
                       "size":  62198
+                  },
+                  {
+                      "path":  "videos/C7_Studio_1.mp4",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/videos/C7_Studio_1.mp4",
+                      "sha256":  "f3e249eb3e68f13de04e287232d4e7a30847b351af888a7a46b129c060aaa1f7",
+                      "size":  888062
+                  },
+                  {
+                      "path":  "videos/C7_Studio_2.mp4",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/videos/C7_Studio_2.mp4",
+                      "sha256":  "a22733113d39f3ced6996aac75145de4bcd75e3c3989d6ff772ad2ee14cdc194",
+                      "size":  1866343
                   }
               ],
     "apkVersionCode":  74,
