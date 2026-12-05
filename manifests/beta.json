@@ -2,8 +2,8 @@
     "apkSha256":  "1ad06111d525ab918d0f282ba2f43db71aeb65827103dc80f3651a4cac4ae011",
     "requirePro":  false,
     "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/OMODA_Launcher_0.1.73-debug.apk",
-    "contentVersion":  11,
-    "notes":  "OTA v11: добавлен модуль автовозобновления музыки после подсказок навигатора (nav_audio_resume.jar).",
+    "contentVersion":  12,
+    "notes":  "OTA v12: уменьшена задержка автовозобновления музыки после подсказок навигатора (700 мс).",
     "apkVersionName":  "0.1.73",
     "files":  [
                   {
@@ -57,8 +57,8 @@
                   {
                       "path":  "code/nav_audio_resume.jar",
                       "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/nav_audio_resume.jar",
-                      "sha256":  "d005c684513ff93bd2a4fa64bd5dc0e217c8c37733877db1a5f5608aa03320cb",
-                      "size":  5275
+                      "sha256":  "89ce35e45efb25ac8f3869338479ba849fbb8845109034660217292cd57ac421",
+                      "size":  5274
                   }
               ],
     "apkVersionCode":  74,
@@ -81,7 +81,7 @@
                         "title":  "Автовозобновление музыки",
                         "subtitle":  "Возвращает воспроизведение после подсказок навигатора, если плеер ушёл на паузу.",
                         "icon":  "↻",
-                        "version":  "1.0",
+                        "version":  "1.1",
                         "minApiVersion":  3,
                         "jarPath":  "code/nav_audio_resume.jar",
                         "className":  "com.omoda.launcher.modules.NavAudioResumeModule",
