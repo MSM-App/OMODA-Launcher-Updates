@@ -2,8 +2,8 @@
     "apkSha256":  "1ad06111d525ab918d0f282ba2f43db71aeb65827103dc80f3651a4cac4ae011",
     "requirePro":  false,
     "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/OMODA_Launcher_0.1.73-debug.apk",
-    "contentVersion":  12,
-    "notes":  "OTA v12: уменьшена задержка автовозобновления музыки после подсказок навигатора (700 мс).",
+    "contentVersion":  13,
+    "notes":  "OTA v13: универсальное свободное окно приложений и ссылка/QR-код Telegram (@OMODA_C7_SOFT) в разделе «О программе».",
     "apkVersionName":  "0.1.73",
     "files":  [
                   {
@@ -59,6 +59,18 @@
                       "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/nav_audio_resume.jar",
                       "sha256":  "89ce35e45efb25ac8f3869338479ba849fbb8845109034660217292cd57ac421",
                       "size":  5274
+                  },
+                  {
+                      "path":  "code/app_window_tg.jar",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/app_window_tg.jar",
+                      "sha256":  "8bc9fbe2060bc3f6e19e6994b25750d0105819c40e2e9e5f8cbf50c37992822e",
+                      "size":  9138
+                  },
+                  {
+                      "path":  "telegram_qr.png",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/assets/telegram_qr.png",
+                      "sha256":  "dab5c3641febd93b920d57ba6f028e8fb8a80245d6e87d17c5207202286d29f0",
+                      "size":  62198
                   }
               ],
     "apkVersionCode":  74,
@@ -89,6 +101,20 @@
                         "parentCategory":  "",
                         "autoLoad":  true,
                         "disableNote":  "При отключении музыка не будет автоматически возобновляться после голосовых подсказок навигатора."
+                    },
+                    {
+                        "id":  "app_window_tg",
+                        "title":  "Окно приложений и Telegram",
+                        "subtitle":  "Универсальное боковое окно приложений и QR-код @OMODA_C7_SOFT в «О программе».",
+                        "icon":  "⧉",
+                        "version":  "1.0",
+                        "minApiVersion":  3,
+                        "jarPath":  "code/app_window_tg.jar",
+                        "className":  "com.omoda.launcher.modules.AppWindowTelegramModule",
+                        "settingsCategory":  "",
+                        "parentCategory":  "",
+                        "autoLoad":  true,
+                        "disableNote":  "При отключении вернётся стандартная карточка навигации."
                     }
                 ]
 }
