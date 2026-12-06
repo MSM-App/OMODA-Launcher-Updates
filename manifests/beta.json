@@ -1,10 +1,10 @@
 {
-    "apkSha256":  "1ad06111d525ab918d0f282ba2f43db71aeb65827103dc80f3651a4cac4ae011",
+    "apkSha256":  "91146c7ab0d5d9d9177c271b91880545111deeac638b444ba74d6308e77155cc",
     "requirePro":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/OMODA_Launcher_0.1.73-debug.apk",
+    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.74/OMODA_Launcher_0.1.74-debug.apk",
     "contentVersion":  15,
-    "notes":  "OTA v15: новые модули отображаются сверху списка; включает 2 новых видео-фона OMODA C7 (C7 Studio 1 и C7 Studio 2).",
-    "apkVersionName":  "0.1.73",
+    "notes":  "Монитор трафика: статистика Wi-Fi по приложениям (Usage Access); отдельные RX/TX-счётчики Ethernet eth1 (T-Box) и eth0; защита от двойного учёта при первом замере и перезагрузке. UID-разбивка Ethernet недоступна через публичный API Android 11.",
+    "apkVersionName":  "0.1.74",
     "files":  [
                   {
                       "path":  "space/dancer_rig/hair_bun.png",
@@ -85,12 +85,12 @@
                       "size":  1866343
                   }
               ],
-    "apkVersionCode":  74,
+    "apkVersionCode":  75,
     "modules":  [
                     {
                         "id":  "app_window_tg",
                         "title":  "Окно приложений и Telegram",
-                        "subtitle":  "Универсальное боковое окно приложений и QR-код @OMODA_C7_SOFT в «О программе».",
+                        "subtitle":  "Универсальное боковое окно приложений и QR-код @OMODA_C7_SOFT в разделе «О программе».",
                         "icon":  "⧉",
                         "version":  "1.0",
                         "minApiVersion":  3,
@@ -118,7 +118,7 @@
                     {
                         "jarPath":  "code/music_sources.jar",
                         "id":  "music_sources",
-                        "subtitle":  "VK Музыка и сохранённые приложения в плеере",
+                        "subtitle":  "VK Музыка и сохранённые приложения в плеере.",
                         "version":  "1.0",
                         "autoLoad":  true,
                         "icon":  "♫",
