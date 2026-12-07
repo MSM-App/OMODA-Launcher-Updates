@@ -2,8 +2,8 @@
     "apkSha256":  "91146c7ab0d5d9d9177c271b91880545111deeac638b444ba74d6308e77155cc",
     "requirePro":  false,
     "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.74/OMODA_Launcher_0.1.74-debug.apk",
-    "contentVersion":  16,
-    "notes":  "OTA v16: углы панелей 10 dp, супертёмный OLED-режим, тёмные акценты и переливающийся фон (theme_corners_fx.jar).",
+    "contentVersion":  17,
+    "notes":  "OTA v17: полноценные тёмные схемы (Obsidian OLED, Midnight, Dark Emerald, Dark Crimson) и тёмные акценты кнопок в «Экран и оформление».",
     "apkVersionName":  "0.1.74",
     "files":  [
                   {
@@ -87,18 +87,18 @@
                   {
                       "path":  "code/theme_corners_fx.jar",
                       "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/theme_corners_fx.jar",
-                      "sha256":  "8a662d92282e5c06ec6428585bff2718cb35676f2632daaae9ceab26134b025c",
-                      "size":  8148
+                      "sha256":  "bd6e6c1f05019ab9a7e90665bc0b6eeffbb9e25c88e3bb81c468db832b9010",
+                      "size":  10120
                   }
               ],
     "apkVersionCode":  75,
     "modules":  [
                     {
                         "id":  "theme_corners_fx",
-                        "title":  "Углы 10dp, OLED-тема и живой фон",
-                        "subtitle":  "Скругление панелей 10 dp, супертёмный OLED-режим и переливающийся фон.",
+                        "title":  "Углы 10dp, OLED-темы и живой фон",
+                        "subtitle":  "Скругление панелей 10 dp, тёмные схемы OLED и переливающийся фон.",
                         "icon":  "✦",
-                        "version":  "1.0",
+                        "version":  "1.1",
                         "minApiVersion":  3,
                         "jarPath":  "code/theme_corners_fx.jar",
                         "className":  "com.omoda.launcher.modules.ThemeCornersFxModule",
