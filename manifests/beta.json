@@ -2,8 +2,8 @@
     "apkSha256":  "91146c7ab0d5d9d9177c271b91880545111deeac638b444ba74d6308e77155cc",
     "requirePro":  false,
     "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.74/OMODA_Launcher_0.1.74-debug.apk",
-    "contentVersion":  15,
-    "notes":  "Монитор трафика: статистика Wi-Fi по приложениям (Usage Access); отдельные RX/TX-счётчики Ethernet eth1 (T-Box) и eth0; защита от двойного учёта при первом замере и перезагрузке. UID-разбивка Ethernet недоступна через публичный API Android 11.",
+    "contentVersion":  16,
+    "notes":  "OTA v16: углы панелей 10 dp, супертёмный OLED-режим, тёмные акценты и переливающийся фон (theme_corners_fx.jar).",
     "apkVersionName":  "0.1.74",
     "files":  [
                   {
@@ -83,10 +83,30 @@
                       "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/videos/C7_Studio_2.mp4",
                       "sha256":  "a22733113d39f3ced6996aac75145de4bcd75e3c3989d6ff772ad2ee14cdc194",
                       "size":  1866343
+                  },
+                  {
+                      "path":  "code/theme_corners_fx.jar",
+                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/theme_corners_fx.jar",
+                      "sha256":  "8a662d92282e5c06ec6428585bff2718cb35676f2632daaae9ceab26134b025c",
+                      "size":  8148
                   }
               ],
     "apkVersionCode":  75,
     "modules":  [
+                    {
+                        "id":  "theme_corners_fx",
+                        "title":  "Углы 10dp, OLED-тема и живой фон",
+                        "subtitle":  "Скругление панелей 10 dp, супертёмный OLED-режим и переливающийся фон.",
+                        "icon":  "✦",
+                        "version":  "1.0",
+                        "minApiVersion":  3,
+                        "jarPath":  "code/theme_corners_fx.jar",
+                        "className":  "com.omoda.launcher.modules.ThemeCornersFxModule",
+                        "settingsCategory":  "",
+                        "parentCategory":  "",
+                        "autoLoad":  true,
+                        "disableNote":  "При отключении вернутся стандартное скругление и статичный фон."
+                    },
                     {
                         "id":  "app_window_tg",
                         "title":  "Окно приложений и Telegram",
