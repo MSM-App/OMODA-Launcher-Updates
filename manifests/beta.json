@@ -1,152 +1,153 @@
 {
-    "apkSha256":  "91146c7ab0d5d9d9177c271b91880545111deeac638b444ba74d6308e77155cc",
-    "requirePro":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.74/OMODA_Launcher_0.1.74-debug.apk",
-    "contentVersion":  17,
-    "notes":  "OTA v17: полноценные тёмные схемы (Obsidian OLED, Midnight, Dark Emerald, Dark Crimson) и тёмные акценты кнопок в «Экран и оформление».",
-    "apkVersionName":  "0.1.74",
-    "files":  [
-                  {
-                      "path":  "space/dancer_rig/hair_bun.png",
-                      "url":  "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
-                      "sha256":  "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
-                      "size":  12548
-                  },
-                  {
-                      "path":  "code/music_sources.jar",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/code/music_sources.jar",
-                      "sha256":  "3044a56a156877bf45713299b31a4de1f14b01c085d0a712f03d6901567c3584",
-                      "size":  9750
-                  },
-                  {
-                      "path":  "videos/girl_1_dance.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_1_dance.mp4",
-                      "sha256":  "701c020241a43c40182f43bd17cba0a34f79489e35afdbd235c0a2f3b37d4d4f",
-                      "size":  1945025
-                  },
-                  {
-                      "path":  "videos/girl_1_idle.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_1_idle.mp4",
-                      "sha256":  "c4bec2df81100575f0a31837b92c4eaa9171f3e9db56d7c6e6ee6e6a48cb6d7a",
-                      "size":  1327150
-                  },
-                  {
-                      "path":  "videos/girl_2_dance.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_2_dance.mp4",
-                      "sha256":  "c6dd2277b533f1aa9895ee4978e1f400b7ecab01b5f2f8e3cc23af072d531de6",
-                      "size":  1663619
-                  },
-                  {
-                      "path":  "videos/girl_2_idle.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_2_idle.mp4",
-                      "sha256":  "899e5db69cc6e4dd6723587f775b958c33df8c9d724912da39f5adb70ea69324",
-                      "size":  1223655
-                  },
-                  {
-                      "path":  "videos/girl_3_dance.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_3_dance.mp4",
-                      "sha256":  "a0e2d856fb55fb78f25402f1de3d025148ce47061b0fd3f235b202298db83e18",
-                      "size":  2003432
-                  },
-                  {
-                      "path":  "videos/girl_3_idle.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_3_idle.mp4",
-                      "sha256":  "589b3da1d5991220d2c9b77c70bfffb163f2c75c2bdf3bdd85848556d6699250",
-                      "size":  1264652
-                  },
-                  {
-                      "path":  "code/nav_audio_resume.jar",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/nav_audio_resume.jar",
-                      "sha256":  "89ce35e45efb25ac8f3869338479ba849fbb8845109034660217292cd57ac421",
-                      "size":  5274
-                  },
-                  {
-                      "path":  "code/app_window_tg.jar",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/app_window_tg.jar",
-                      "sha256":  "8bc9fbe2060bc3f6e19e6994b25750d0105819c40e2e9e5f8cbf50c37992822e",
-                      "size":  9138
-                  },
-                  {
-                      "path":  "telegram_qr.png",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/assets/telegram_qr.png",
-                      "sha256":  "dab5c3641febd93b920d57ba6f028e8fb8a80245d6e87d17c5207202286d29f0",
-                      "size":  62198
-                  },
-                  {
-                      "path":  "videos/C7_Studio_1.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/videos/C7_Studio_1.mp4",
-                      "sha256":  "f3e249eb3e68f13de04e287232d4e7a30847b351af888a7a46b129c060aaa1f7",
-                      "size":  888062
-                  },
-                  {
-                      "path":  "videos/C7_Studio_2.mp4",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/videos/C7_Studio_2.mp4",
-                      "sha256":  "a22733113d39f3ced6996aac75145de4bcd75e3c3989d6ff772ad2ee14cdc194",
-                      "size":  1866343
-                  },
-                  {
-                      "path":  "code/theme_corners_fx.jar",
-                      "url":  "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/theme_corners_fx.jar?v=17",
-                      "sha256":  "bd6e6c1f05019ab9a7b7e90665bc0b6eeffbb9e25c88e3bb81c468db832b9010",
-                      "size":  10120
-                  }
-              ],
-    "apkVersionCode":  75,
-    "modules":  [
-                    {
-                        "id":  "theme_corners_fx",
-                        "title":  "Углы 10dp, OLED-темы и живой фон",
-                        "subtitle":  "Скругление панелей 10 dp, тёмные схемы OLED и переливающийся фон.",
-                        "icon":  "✦",
-                        "version":  "1.1",
-                        "minApiVersion":  3,
-                        "jarPath":  "code/theme_corners_fx.jar",
-                        "className":  "com.omoda.launcher.modules.ThemeCornersFxModule",
-                        "settingsCategory":  "",
-                        "parentCategory":  "",
-                        "autoLoad":  true,
-                        "disableNote":  "При отключении вернутся стандартное скругление и статичный фон."
-                    },
-                    {
-                        "id":  "app_window_tg",
-                        "title":  "Окно приложений и Telegram",
-                        "subtitle":  "Универсальное боковое окно приложений и QR-код @OMODA_C7_SOFT в разделе «О программе».",
-                        "icon":  "⧉",
-                        "version":  "1.0",
-                        "minApiVersion":  3,
-                        "jarPath":  "code/app_window_tg.jar",
-                        "className":  "com.omoda.launcher.modules.AppWindowTelegramModule",
-                        "settingsCategory":  "",
-                        "parentCategory":  "",
-                        "autoLoad":  true,
-                        "disableNote":  "При отключении вернётся стандартная карточка навигации."
-                    },
-                    {
-                        "id":  "nav_audio_resume",
-                        "title":  "Автовозобновление музыки",
-                        "subtitle":  "Возвращает воспроизведение после подсказок навигатора, если плеер ушёл на паузу.",
-                        "icon":  "↻",
-                        "version":  "1.1",
-                        "minApiVersion":  3,
-                        "jarPath":  "code/nav_audio_resume.jar",
-                        "className":  "com.omoda.launcher.modules.NavAudioResumeModule",
-                        "settingsCategory":  "",
-                        "parentCategory":  "",
-                        "autoLoad":  true,
-                        "disableNote":  "При отключении музыка не будет автоматически возобновляться после голосовых подсказок навигатора."
-                    },
-                    {
-                        "jarPath":  "code/music_sources.jar",
-                        "id":  "music_sources",
-                        "subtitle":  "VK Музыка и сохранённые приложения в плеере.",
-                        "version":  "1.0",
-                        "autoLoad":  true,
-                        "icon":  "♫",
-                        "settingsCategory":  "",
-                        "className":  "com.omoda.launcher.modules.MusicSourcesModule",
-                        "title":  "Источники музыки",
-                        "parentCategory":  "",
-                        "minApiVersion":  3
-                    }
-                ]
+  "apkSha256": "91146c7ab0d5d9d9177c271b91880545111deeac638b444ba74d6308e77155cc",
+  "requirePro": false,
+  "apkUrl": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.74/OMODA_Launcher_0.1.74-debug.apk",
+  "contentVersion": 18,
+  "notes": "v18: Тёмные темы и OLED (OTA) в Настройках и Экран и оформление + углы 10dp + живой фон.",
+  "apkVersionName": "0.1.74",
+  "files": [
+    {
+      "path": "space/dancer_rig/hair_bun.png",
+      "url": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
+      "sha256": "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
+      "size": 12548
+    },
+    {
+      "path": "code/music_sources.jar",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/code/music_sources.jar",
+      "sha256": "3044a56a156877bf45713299b31a4de1f14b01c085d0a712f03d6901567c3584",
+      "size": 9750
+    },
+    {
+      "path": "videos/girl_1_dance.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_1_dance.mp4",
+      "sha256": "701c020241a43c40182f43bd17cba0a34f79489e35afdbd235c0a2f3b37d4d4f",
+      "size": 1945025
+    },
+    {
+      "path": "videos/girl_1_idle.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_1_idle.mp4",
+      "sha256": "c4bec2df81100575f0a31837b92c4eaa9171f3e9db56d7c6e6ee6e6a48cb6d7a",
+      "size": 1327150
+    },
+    {
+      "path": "videos/girl_2_dance.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_2_dance.mp4",
+      "sha256": "c6dd2277b533f1aa9895ee4978e1f400b7ecab01b5f2f8e3cc23af072d531de6",
+      "size": 1663619
+    },
+    {
+      "path": "videos/girl_2_idle.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_2_idle.mp4",
+      "sha256": "899e5db69cc6e4dd6723587f775b958c33df8c9d724912da39f5adb70ea69324",
+      "size": 1223655
+    },
+    {
+      "path": "videos/girl_3_dance.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_3_dance.mp4",
+      "sha256": "a0e2d856fb55fb78f25402f1de3d025148ce47061b0fd3f235b202298db83e18",
+      "size": 2003432
+    },
+    {
+      "path": "videos/girl_3_idle.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_3_idle.mp4",
+      "sha256": "589b3da1d5991220d2c9b77c70bfffb163f2c75c2bdf3bdd85848556d6699250",
+      "size": 1264652
+    },
+    {
+      "path": "code/nav_audio_resume.jar",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/nav_audio_resume.jar",
+      "sha256": "89ce35e45efb25ac8f3869338479ba849fbb8845109034660217292cd57ac421",
+      "size": 5274
+    },
+    {
+      "path": "code/app_window_tg.jar",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/app_window_tg.jar",
+      "sha256": "8bc9fbe2060bc3f6e19e6994b25750d0105819c40e2e9e5f8cbf50c37992822e",
+      "size": 9138
+    },
+    {
+      "path": "telegram_qr.png",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/assets/telegram_qr.png",
+      "sha256": "dab5c3641febd93b920d57ba6f028e8fb8a80245d6e87d17c5207202286d29f0",
+      "size": 62198
+    },
+    {
+      "path": "videos/C7_Studio_1.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/videos/C7_Studio_1.mp4",
+      "sha256": "f3e249eb3e68f13de04e287232d4e7a30847b351af888a7a46b129c060aaa1f7",
+      "size": 888062
+    },
+    {
+      "path": "videos/C7_Studio_2.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/videos/C7_Studio_2.mp4",
+      "sha256": "a22733113d39f3ced6996aac75145de4bcd75e3c3989d6ff772ad2ee14cdc194",
+      "size": 1866343
+    },
+    {
+      "path": "code/theme_corners_fx.jar",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/code/theme_corners_fx.jar?v=18",
+      "sha256": "16a0a5bc618933fdf6c41f1301c032d1c880275ac0f7199f330de60e21a07473",
+      "size": 11945
+    }
+  ],
+  "apkVersionCode": 75,
+  "modules": [
+    {
+      "id": "theme_corners_fx",
+      "title": "Углы 10dp, OLED-темы и живой фон",
+      "subtitle": "Скругление панелей 10 dp, тёмные схемы OLED и переливающийся фон.",
+      "icon": "✦",
+      "version": "1.1",
+      "minApiVersion": 3,
+      "jarPath": "code/theme_corners_fx.jar",
+      "className": "com.omoda.launcher.modules.ThemeCornersFxModule",
+      "settingsCategory": "",
+      "parentCategory": "",
+      "autoLoad": true,
+      "disableNote": "При отключении вернутся стандартное скругление и статичный фон.",
+      "versionName": "1.2"
+    },
+    {
+      "id": "app_window_tg",
+      "title": "Окно приложений и Telegram",
+      "subtitle": "Универсальное боковое окно приложений и QR-код @OMODA_C7_SOFT в разделе «О программе».",
+      "icon": "⧉",
+      "version": "1.0",
+      "minApiVersion": 3,
+      "jarPath": "code/app_window_tg.jar",
+      "className": "com.omoda.launcher.modules.AppWindowTelegramModule",
+      "settingsCategory": "",
+      "parentCategory": "",
+      "autoLoad": true,
+      "disableNote": "При отключении вернётся стандартная карточка навигации."
+    },
+    {
+      "id": "nav_audio_resume",
+      "title": "Автовозобновление музыки",
+      "subtitle": "Возвращает воспроизведение после подсказок навигатора, если плеер ушёл на паузу.",
+      "icon": "↻",
+      "version": "1.1",
+      "minApiVersion": 3,
+      "jarPath": "code/nav_audio_resume.jar",
+      "className": "com.omoda.launcher.modules.NavAudioResumeModule",
+      "settingsCategory": "",
+      "parentCategory": "",
+      "autoLoad": true,
+      "disableNote": "При отключении музыка не будет автоматически возобновляться после голосовых подсказок навигатора."
+    },
+    {
+      "jarPath": "code/music_sources.jar",
+      "id": "music_sources",
+      "subtitle": "VK Музыка и сохранённые приложения в плеере.",
+      "version": "1.0",
+      "autoLoad": true,
+      "icon": "♫",
+      "settingsCategory": "",
+      "className": "com.omoda.launcher.modules.MusicSourcesModule",
+      "title": "Источники музыки",
+      "parentCategory": "",
+      "minApiVersion": 3
+    }
+  ]
 }
