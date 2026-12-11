@@ -1,0 +1,29 @@
+{
+  "contentVersion": 2,
+  "notes": "Alpha-канал: OEM-лаборатория управления v1.1 (APK alpha14, API v3).",
+  "requirePro": false,
+  "files": [
+    {
+      "path": "code/oem_control_lab.jar",
+      "url": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v3-beta/OemControlLab.jar",
+      "sha256": "726ca0858adbbfe001c60568cdc46354fb26ea1d7adc8b1559da4a09f7e2f235",
+      "size": 37695
+    }
+  ],
+  "modules": [
+    {
+      "id": "oem_control_lab",
+      "title": "OEM-лаборатория управления",
+      "subtitle": "OTA-страница экспериментального управления климатом, подогревами и багажником",
+      "icon": "⚙",
+      "version": "1.1",
+      "minApiVersion": 3,
+      "jarPath": "code/oem_control_lab.jar",
+      "className": "com.omoda.launcher.modules.OemControlLabModule",
+      "settingsCategory": "oem_control_lab",
+      "parentCategory": "",
+      "autoLoad": true,
+      "disableNote": "При отключении страница OEM-лаборатории исчезает из настроек. Встроенная страница alpha13 остаётся резервом."
+    }
+  ]
+}
