@@ -1,13 +1,13 @@
 {
-  "contentVersion": 2,
-  "notes": "Alpha-канал: OEM-лаборатория управления v1.1 (APK alpha14, API v3).",
+  "contentVersion": 3,
+  "notes": "Alpha-канал: OEM-лаборатория v1.2 — транспорт Northstar для заднего стекла, полевые статусы alpha14, диагностика багажника.",
   "requirePro": false,
   "files": [
     {
       "path": "code/oem_control_lab.jar",
       "url": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v3-beta/OemControlLab.jar",
-      "sha256": "726ca0858adbbfe001c60568cdc46354fb26ea1d7adc8b1559da4a09f7e2f235",
-      "size": 37695
+      "sha256": "26300358e113c6e9bf072b169db0d9c24fee5fe397e6c4cdff3e76039395be0a",
+      "size": 38642
     }
   ],
   "modules": [
@@ -16,7 +16,7 @@
       "title": "OEM-лаборатория управления",
       "subtitle": "OTA-страница экспериментального управления климатом, подогревами и багажником",
       "icon": "⚙",
-      "version": "1.1",
+      "version": "1.2",
       "minApiVersion": 3,
       "jarPath": "code/oem_control_lab.jar",
       "className": "com.omoda.launcher.modules.OemControlLabModule",
