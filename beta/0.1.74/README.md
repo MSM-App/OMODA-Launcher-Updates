@@ -53,9 +53,9 @@
 - `com.omoda.launcher.debug`
 - `com.omoda.launcher`
 
-[Скачать OMODA_Launcher_ADB_Permissions.zip](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.74-debug/OMODA_Launcher_ADB_Permissions.zip)
+[Скачать OMODA_Launcher_ADB_Permissions.zip](https://github.com/MSM-App/OMODA-Launcher-Updates/raw/refs/heads/main/tools/OMODA_Launcher_ADB_Permissions.zip)
 
-Скрипт выполняет восемь проверок. Он не включает NavKeyAccessibilityService и не меняет список служб специальных возможностей.
+В ADB-пакете исправлена обработка stderr: штатное сообщение ADB о запуске daemon больше не считается аварийным завершением PowerShell. Скрипт выполняет восемь проверок. Он не включает NavKeyAccessibilityService и не меняет список служб специальных возможностей.
 
 ## Совместимость и техническая информация
 

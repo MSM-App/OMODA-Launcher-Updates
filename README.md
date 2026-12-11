@@ -61,9 +61,9 @@ OMODA Launcher объединяет музыку, навигацию и быст
 
 ### 2. ADB-пакет для Windows — выдача разрешений
 
-**[Скачать ADB-пакет для 0.1.74](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.74-debug/OMODA_Launcher_ADB_Permissions.zip)**
+**[Скачать ADB-пакет для 0.1.74](https://github.com/MSM-App/OMODA-Launcher-Updates/raw/refs/heads/main/tools/OMODA_Launcher_ADB_Permissions.zip)**
 
-Это отдельный архив. **APK лаунчера внутри него нет.** В комплект входят `GrantPermissions.bat`, PowerShell-сценарий и ADB Platform Tools.
+Это отдельный архив с исправлением запуска ADB daemon: штатный вывод stderr больше не прерывает PowerShell-скрипт. **APK лаунчера внутри него нет.** В комплект входят `GrantPermissions.bat`, PowerShell-сценарий и ADB Platform Tools.
 
 **Важно:** BAT не устанавливает приложение. Он выдаёт и проверяет разрешения только после того, как APK уже установлен на магнитолу.
 
