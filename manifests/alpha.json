@@ -1,13 +1,13 @@
 {
-  "contentVersion": 3,
-  "notes": "Alpha-канал: OEM-лаборатория v1.2 — транспорт Northstar для заднего стекла, полевые статусы alpha14, диагностика багажника.",
+  "contentVersion": 4,
+  "notes": "Alpha-канал: OEM-лаборатория v1.3 — гипотеза команды закрытия багажника 2 (REARDoorStatus.CLOSE), состояния TrunkSts в подсказках.",
   "requirePro": false,
   "files": [
     {
       "path": "code/oem_control_lab.jar",
       "url": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v3-beta/OemControlLab.jar",
-      "sha256": "26300358e113c6e9bf072b169db0d9c24fee5fe397e6c4cdff3e76039395be0a",
-      "size": 38642
+      "sha256": "c416d620ab863f38fe6412210acecfb021fcaa9b25dba08e072900d2a2840ea0",
+      "size": 39280
     }
   ],
   "modules": [
@@ -16,7 +16,7 @@
       "title": "OEM-лаборатория управления",
       "subtitle": "OTA-страница экспериментального управления климатом, подогревами и багажником",
       "icon": "⚙",
-      "version": "1.2",
+      "version": "1.3",
       "minApiVersion": 3,
       "jarPath": "code/oem_control_lab.jar",
       "className": "com.omoda.launcher.modules.OemControlLabModule",
