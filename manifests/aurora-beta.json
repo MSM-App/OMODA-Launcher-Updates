@@ -1,0 +1,93 @@
+{
+  "product": "omoda-aurora",
+  "schema": 1,
+  "channel": "aurora-beta",
+  "contentVersion": 19,
+  "requirePro": false,
+  "notes": "Aurora OTA v19: проверенные видеосцены, графика и отдельный Java/DEX диагностический модуль. APK обновляется отдельно.",
+  "files": [
+    {
+      "path": "space/dancer_rig/hair_bun.png",
+      "url": "https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/content-v2-beta/hair_bun.png",
+      "sha256": "53ea1963779da49e869de148aa0230f3cb68cdddd84d801ef779e1967557669e",
+      "size": 12548
+    },
+    {
+      "path": "videos/girl_1_dance.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_1_dance.mp4",
+      "sha256": "701c020241a43c40182f43bd17cba0a34f79489e35afdbd235c0a2f3b37d4d4f",
+      "size": 1945025
+    },
+    {
+      "path": "videos/girl_1_idle.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_1_idle.mp4",
+      "sha256": "c4bec2df81100575f0a31837b92c4eaa9171f3e9db56d7c6e6ee6e6a48cb6d7a",
+      "size": 1327150
+    },
+    {
+      "path": "videos/girl_2_dance.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_2_dance.mp4",
+      "sha256": "c6dd2277b533f1aa9895ee4978e1f400b7ecab01b5f2f8e3cc23af072d531de6",
+      "size": 1663619
+    },
+    {
+      "path": "videos/girl_2_idle.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_2_idle.mp4",
+      "sha256": "899e5db69cc6e4dd6723587f775b958c33df8c9d724912da39f5adb70ea69324",
+      "size": 1223655
+    },
+    {
+      "path": "videos/girl_3_dance.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_3_dance.mp4",
+      "sha256": "a0e2d856fb55fb78f25402f1de3d025148ce47061b0fd3f235b202298db83e18",
+      "size": 2003432
+    },
+    {
+      "path": "videos/girl_3_idle.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.69/videos/girl_3_idle.mp4",
+      "sha256": "589b3da1d5991220d2c9b77c70bfffb163f2c75c2bdf3bdd85848556d6699250",
+      "size": 1264652
+    },
+    {
+      "path": "telegram_qr.png",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/assets/telegram_qr.png",
+      "sha256": "dab5c3641febd93b920d57ba6f028e8fb8a80245d6e87d17c5207202286d29f0",
+      "size": 62198
+    },
+    {
+      "path": "videos/C7_Studio_1.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/videos/C7_Studio_1.mp4",
+      "sha256": "f3e249eb3e68f13de04e287232d4e7a30847b351af888a7a46b129c060aaa1f7",
+      "size": 888062
+    },
+    {
+      "path": "videos/C7_Studio_2.mp4",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/0.1.73/videos/C7_Studio_2.mp4",
+      "sha256": "a22733113d39f3ced6996aac75145de4bcd75e3c3989d6ff772ad2ee14cdc194",
+      "size": 1866343
+    },
+    {
+      "path": "code/aurora_ota_diagnostic.jar",
+      "url": "https://raw.githubusercontent.com/MSM-App/OMODA-Launcher-Updates/main/beta/aurora/code/AuroraOtaDiagnostic.jar",
+      "sha256": "5888b9a873eeeab4c4bee5f39260334d4884ef1e490d947f34f64dd610b0e48c",
+      "size": 1638
+    }
+  ],
+  "modules": [
+    {
+      "id": "aurora_ota_diagnostic",
+      "title": "Проверка OTA Java",
+      "subtitle": "Безопасная проверка загрузки Java/DEX модуля без обновления APK и доступа к автомобилю.",
+      "icon": "🧩",
+      "version": "1.0",
+      "minApiVersion": 3,
+      "jarPath": "code/aurora_ota_diagnostic.jar",
+      "className": "com.omoda.launcher.modules.AuroraOtaDiagnosticModule",
+      "settingsCategory": "aurora_ota_diagnostic",
+      "parentCategory": "",
+      "autoLoad": true,
+      "disableNote": "Выключение модуля не влияет на работу лаунчера и на установленные приложения."
+    }
+  ],
+  "publishedAt": "2026-12-14"
+}
