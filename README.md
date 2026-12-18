@@ -19,7 +19,7 @@ OMODA Launcher объединяет музыку, навигацию и быст
 - В настройках «Музыка и воспроизведение» добавлен переключатель «Возобновлять после подсказок навигатора». По умолчанию выключен.
 - При включении функции музыка возобновляется только после распознанной голосовой подсказки навигатора.
 
-Подписанная Release-сборка. Проверки логики пройдены; испытания на магнитоле ещё не проводились.
+Debug-сборка с прежним идентификатором приложения и подписью. Проверки логики пройдены; испытания на магнитоле ещё не проводились.
 
 ## Последние OTA-обновления — Beta v11–v15
 
@@ -60,12 +60,12 @@ OMODA Launcher объединяет музыку, навигацию и быст
 
 ### 1. OMODA Launcher — APK
 
-**Актуальная сборка: OMODA Launcher 0.1.75 (Release).**
+**Актуальная сборка: OMODA Launcher 0.1.75 (Debug).**
 
-- **[Скачать OMODA Launcher 0.1.75 напрямую (APK)](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.75-release/OMODA_Launcher_0.1.75-release.apk)**
-- [Открыть страницу релиза 0.1.75](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/tag/app-v0.1.75-release)
+- **[Скачать OMODA Launcher 0.1.75 напрямую (APK)](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/download/app-v0.1.75-debug/OMODA_Launcher_0.1.75-debug.apk)**
+- [Открыть страницу релиза 0.1.75](https://github.com/MSM-App/OMODA-Launcher-Updates/releases/tag/app-v0.1.75-debug)
 
-Это актуальная подписанная Release-сборка. Предыдущие версии оставлены в Releases для истории и возможного отката. APK обновляется отдельно от ADB-пакета.
+Это актуальная Debug-сборка, совместимая с обновлением 0.1.74-debug. Предыдущие версии оставлены в Releases для истории и возможного отката. APK обновляется отдельно от ADB-пакета.
 
 ### 2. ADB-пакет для Windows — выдача разрешений
 
